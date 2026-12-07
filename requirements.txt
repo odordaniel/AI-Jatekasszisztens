@@ -1,14 +1,14 @@
-PySide6-Essentials>=6.7,<7
+PySide6-Essentials>=6.12.1,<7
 mss>=9,<11
 Pillow>=13.0.0,<14
 requests>=2.31,<3
 pyinstaller>=6.22.3,<7
 keyring>=25,<26
-certifi>=2025.1
+certifi>=2026.11.20
 pyinstaller==6.22.3
 setuptools==84.2.1
 
 # Hangrogzites es Gemini hangfeldolgozas
-google-genai>=1.0
+google-genai>=3.7.0
 soundcard>=0.4,<1
-numpy>=2,<3
+numpy>=2.5.5,<3
